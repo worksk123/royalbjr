@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>रॉयल बाजार | Royal Bajar – Download APK</title>
+<meta name="description" content="रॉयल बाजार (Royal Bajar) गेम ऐप – Android APK डाउनलोड करें।">
+<meta name="theme-color" content="#0b0f2a">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0f2a;
+    --bg2:#141a45;
+    --card:#161c4a;
+    --gold:#f4c04e;
+    --gold2:#ffdf8f;
+    --gold-d:#c8942a;
+    --text:#f3f4ff;
+    --muted:#a9aed6;
+    --line:rgba(244,192,78,.22);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    font-family:"Mukta","Noto Sans Devanagari","Segoe UI",system-ui,Arial,sans-serif;
+    color:var(--text);
+    background:
+      radial-gradient(900px 500px at 85% -10%, rgba(244,192,78,.16), transparent 60%),
+      radial-gradient(700px 500px at -10% 30%, rgba(96,80,220,.28), transparent 60%),
+      var(--bg);
+    line-height:1.55;
+    padding-bottom:92px;
+  }
+  .wrap{max-width:460px;margin:0 auto;padding:0 20px}
+
+  /* top strip */
+  .top{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+  .top .brand{font-family:Cinzel,serif;font-weight:800;letter-spacing:.12em;font-size:.9rem;color:var(--gold)}
+  .top .pill{font-size:.75rem;border:1px solid var(--line);color:var(--gold2);padding:4px 10px;border-radius:99px}
+
+  /* hero – left aligned */
+  .hero{padding:18px 0 8px;display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:center}
+  .logo-box{
+    width:104px;height:104px;border-radius:26px;
+    padding:3px;
+    background:linear-gradient(135deg,var(--gold2),var(--gold-d));
+    box-shadow:0 10px 30px rgba(244,192,78,.25);
+  }
+  .logo-box .in{width:100%;height:100%;border-radius:23px;background:#0b0f2a;display:grid;place-items:center;overflow:hidden}
+  .logo-box img{width:100%;height:100%;object-fit:cover;display:block}
+  .logo-fallback{font-family:Cinzel,serif;font-weight:800;font-size:2.6rem;color:var(--gold)}
+  h1{font-size:2rem;font-weight:800;line-height:1.1;color:#fff}
+  .en{font-family:Cinzel,serif;font-weight:800;letter-spacing:.14em;font-size:1rem;color:var(--gold);margin-top:6px}
+  .sub{color:var(--muted);font-size:.95rem;margin-top:4px}
+
+  .lead{margin:22px 0 18px;font-size:1.05rem;color:#dfe2ff}
+  .lead b{color:var(--gold2)}
+
+  /* buttons */
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:12px;
+    width:100%;padding:16px 18px;
+    font:inherit;font-weight:800;font-size:1.2rem;color:#2a1d00;text-decoration:none;
+    background:linear-gradient(180deg,var(--gold2),var(--gold) 55%,var(--gold-d));
+    border:0;border-radius:16px;cursor:pointer;
+    box-shadow:0 8px 24px rgba(244,192,78,.28), inset 0 1px 0 rgba(255,255,255,.55);
+    -webkit-tap-highlight-color:transparent;
+    transition:transform .1s, filter .15s;
+  }
+  .btn:hover{filter:brightness(1.05)}
+  .btn:active{transform:scale(.985)}
+  .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+  .btn svg{width:22px;height:22px;flex:none}
+  .btn span{line-height:1.15;text-align:left}
+  .btn small{display:block;font-weight:600;font-size:.8rem;opacity:.8}
+  .note{min-height:1.5em;margin-top:10px;text-align:center;font-size:.9rem;color:var(--gold2)}
+
+  /* info ticket */
+  .ticket{
+    margin:22px 0 0;
+    background:linear-gradient(180deg,var(--card),var(--bg2));
+    border:1px solid var(--line);border-radius:18px;
+    display:grid;grid-template-columns:repeat(3,1fr);
+    position:relative;
+  }
+  .ticket div{padding:14px 6px;text-align:center;font-size:.8rem;color:var(--muted)}
+  .ticket div+div{border-left:1px dashed var(--line)}
+  .ticket b{display:block;color:var(--gold2);font-size:1.05rem}
+
+  /* features 2x2 */
+  h2{font-family:Mukta,sans-serif;font-size:1.2rem;font-weight:800;margin:34px 0 14px}
+  h2 em{font-style:normal;color:var(--gold)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .f{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:16px 14px}
+  .f i{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:rgba(244,192,78,.14);color:var(--gold);margin-bottom:10px}
+  .f i svg{width:20px;height:20px}
+  .f b{display:block;font-size:1rem}
+  .f p{font-size:.85rem;color:var(--muted);line-height:1.4}
+
+  /* steps timeline */
+  .tl{list-style:none;position:relative;margin-left:6px}
+  .tl::before{content:"";position:absolute;left:14px;top:8px;bottom:8px;width:2px;background:var(--line)}
+  .tl li{position:relative;padding:0 0 18px 46px}
+  .tl li::before{
+    counter-increment:s;content:counter(s);
+    position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;
+    display:grid;place-items:center;font-weight:800;font-size:.9rem;
+    color:#2a1d00;background:var(--gold);box-shadow:0 0 0 4px var(--bg);
+  }
+  .tl{counter-reset:s}
+  .tl b{display:block}
+  .tl span{color:var(--muted);font-size:.88rem}
+
+  /* faq */
+  details{border:1px solid var(--line);border-radius:14px;padding:13px 16px;margin-bottom:10px;background:rgba(255,255,255,.03)}
+  summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:10px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--gold);font-size:1.3rem;line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{margin-top:8px;color:var(--muted);font-size:.92rem}
+
+  .f p span{display:block;margin-top:3px;opacity:.8}
+  details p span{display:block;margin-top:6px;opacity:.85}
+  footer{text-align:center;color:#6f75a8;font-size:.78rem;padding:30px 0 10px}
+
+  /* sticky bottom bar */
+  .bar{
+    position:fixed;left:0;right:0;bottom:0;z-index:20;
+    padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));
+    background:rgba(11,15,42,.92);
+    -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+    border-top:1px solid var(--line);
+  }
+  .bar .in{max-width:460px;margin:0 auto;display:flex;align-items:center;gap:12px}
+  .bar .t{flex:1;min-width:0;line-height:1.2}
+  .bar .t b{display:block;font-size:.98rem}
+  .bar .t small{color:var(--muted);font-size:.78rem}
+  .bar .btn{width:auto;padding:12px 20px;font-size:1rem;border-radius:12px;white-space:nowrap}
+  .btn.done{filter:saturate(.7)}
+
+  @media (max-width:360px){
+    .hero{grid-template-columns:84px 1fr}
+    .logo-box{width:84px;height:84px;border-radius:22px}
+    h1{font-size:1.7rem}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1563880912246007');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1563880912246007&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+
+<div class="wrap">
+  <div class="top">
+    <div class="brand">ROYAL BAJAR</div>
+    <div class="pill">Android APK</div>
+  </div>
+
+  <header class="hero">
+    <div class="logo-box"><div class="in">
+      <img id="logo" src="logo.png" alt="रॉयल बाजार – Royal Bajar logo" width="104" height="104">
+    </div></div>
+    <div>
+      <h1>रॉयल बाजार</h1>
+      <div class="en">ROYAL BAJAR</div>
+      <p class="sub">गेम ऐप · Game App</p>
+    </div>
+  </header>
+
+  <p class="lead"><b>रॉयल बाजार</b> ऐप अपने Android फ़ोन में डाउनलोड करें और इंस्टॉल करके खेलना शुरू करें।<br>
+    <span style="color:var(--muted);font-size:.92rem">Download the <b style="font-weight:600">Royal Bajar</b> game app on your Android phone.</span></p>
+
+  <a class="btn dl" href="royal.apk" download="royal.apk" rel="nofollow">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+    <span>APK डाउनलोड करें<small>Download APK</small></span>
+  </a>
+  <p class="note" id="note" aria-live="polite"></p>
+
+  <div class="ticket">
+    <div><b>Android</b>एंड्रॉइड</div>
+    <div><b>Free</b>मुफ़्त</div>
+    <div><b>Direct</b>सीधा APK</div>
+  </div>
+
+  <h2>क्यों <em>रॉयल बाजार</em>? · Why <em>Royal Bajar</em>?</h2>
+  <div class="grid">
+    <div class="f"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></i><b>तेज़ · Fast</b><p>हल्का ऐप, जल्दी खुलता है<span>Light app that opens quickly</span></p></div>
+    <div class="f"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></i><b>आसान · Simple</b><p>सीधा और समझने में आसान<span>Clean and easy to use</span></p></div>
+    <div class="f"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg></i><b>सीधा डाउनलोड · Direct</b><p>Direct APK, कोई झंझट नहीं<span>Direct APK, no hassle</span></p></div>
+    <div class="f"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l4 4 5-7 5 7 4-4-2 12H5z"/></svg></i><b>रॉयल अनुभव · Royal Feel</b><p>साफ़ और शानदार डिज़ाइन<span>Neat and stylish design</span></p></div>
+  </div>
+
+  <h2>इंस्टॉल कैसे करें · <em>How to install</em></h2>
+  <ol class="tl">
+    <li><b>APK डाउनलोड करें</b><span>Download the APK file</span></li>
+    <li><b>डाउनलोड की गई फ़ाइल खोलें</b><span>Open the downloaded file</span></li>
+    <li><b>“Unknown sources” की अनुमति दें</b><span>If asked, allow installs from this source</span></li>
+    <li><b>Install दबाएँ और ऐप खोलें</b><span>Tap Install and open the app</span></li>
+  </ol>
+
+  <h2>सवाल-जवाब · <em>FAQ</em></h2>
+  <details><summary>ऐप कैसे इंस्टॉल होगा? · How do I install the app?</summary><p>APK डाउनलोड होने के बाद उसे खोलें, अगर फ़ोन पूछे तो “इस स्रोत से इंस्टॉल” की अनुमति दें, फिर Install दबाएँ।<span>Open the APK after it downloads, allow installs from this source if your phone asks, then tap Install.</span></p></details>
+  <details><summary>Install blocked दिखे तो? · Install is blocked?</summary><p>Settings → Security में जाकर अपने ब्राउज़र के लिए “Install unknown apps” चालू करें, फिर दोबारा कोशिश करें।<span>Go to Settings → Security, turn on “Install unknown apps” for your browser, then try again.</span></p></details>
+  <details><summary>Download शुरू नहीं हुआ? · Download did not start?</summary><p>पेज खुलने के 1-2 सेकंड बाद बटन दबाएँ। फिर भी न हो तो दूसरे ब्राउज़र (Chrome) में खोलें।<span>Tap the button 1-2 seconds after the page opens. If it still fails, open the page in Chrome.</span></p></details>
+
+  <footer>© Royal Bajar · रॉयल बाजार</footer>
+</div>
+
+<!-- sticky bottom download bar -->
+<div class="bar">
+  <div class="in">
+    <div class="t"><b>रॉयल बाजार</b><small>Royal Bajar · Android APK</small></div>
+    <a class="btn dl" href="royal.apk" download="royal.apk" rel="nofollow">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:18px;height:18px"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+      <span>Download</span>
+    </a>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- Settings ---------- */
+  var APK_FILE  = 'royal.apk';           // APK ka naam (index.html ke saath same folder me)
+  var MIN_DELAY = 1000;                  // page load ke 1 second ke andar click count nahi hoga
+  var STORE_KEY = 'royal_bajar_clicked';
+
+  /* ---------- Tracking: Meta Pixel Lead (sirf valid click par, sirf ek baar) ---------- */
+  function countClick() {
+    if (typeof fbq === 'function') { fbq('track', 'Lead'); }
+  }
+
+  var btns = document.querySelectorAll('.dl');
+  var note = document.getElementById('note');
+  var loadedAt = Date.now();
+  var lastPointerDown = 0;
+  var humanSignals = 0;
+  var counted = false;
+
+  /* ---------- Logo fallback (agar logo.png na mile) ---------- */
+  var logo = document.getElementById('logo');
+  logo.addEventListener('error', function () {
+    var f = document.createElement('div');
+    f.className = 'logo-fallback';
+    f.textContent = 'R';
+    logo.replaceWith(f);
+  });
+
+  /* ---------- Bot / headless detection ---------- */
+  function looksLikeBot() {
+    var ua = navigator.userAgent || '';
+    if (navigator.webdriver) return true;
+    if (/HeadlessChrome|PhantomJS|Puppeteer|Playwright|Selenium|bot|crawl|spider|slurp|facebookexternalhit|Lighthouse|curl|python-requests/i.test(ua)) return true;
+    if (window.callPhantom || window._phantom || window.__nightmare) return true;
+    if (!navigator.languages || navigator.languages.length === 0) return true;
+    if (window.outerWidth === 0 && window.outerHeight === 0) return true;
+    return false;
+  }
+  var isBot = looksLikeBot();
+
+  /* ---------- Real human interaction signals ---------- */
+  function signal(e) { if (e.isTrusted) humanSignals++; }
+  ['touchstart', 'touchmove', 'mousemove', 'scroll', 'keydown', 'wheel'].forEach(function (t) {
+    window.addEventListener(t, signal, { passive: true });
+  });
+  Array.prototype.forEach.call(btns, function (b) {
+    b.addEventListener('pointerdown', function (e) {
+      if (e.isTrusted) { lastPointerDown = Date.now(); humanSignals++; }
+    }, { passive: true });
+  });
+
+  /* ---------- One click per visitor (storage + cookie + memory) ---------- */
+  function alreadyCounted() {
+    if (counted) return true;
+    try { if (localStorage.getItem(STORE_KEY)) return true; } catch (e) {}
+    try { if (sessionStorage.getItem(STORE_KEY)) return true; } catch (e) {}
+    if (document.cookie.indexOf(STORE_KEY + '=1') !== -1) return true;
+    return false;
+  }
+  function markCounted() {
+    counted = true;
+    try { localStorage.setItem(STORE_KEY, String(Date.now())); } catch (e) {}
+    try { sessionStorage.setItem(STORE_KEY, '1'); } catch (e) {}
+    document.cookie = STORE_KEY + '=1; max-age=31536000; path=/; SameSite=Lax';
+  }
+
+  /* ---------- Download ---------- */
+  function startDownload() {
+    var a = document.createElement('a');
+    a.href = APK_FILE;
+    a.download = APK_FILE;
+    a.rel = 'nofollow';
+    a.style.display = 'none';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { a.remove(); }, 1000);
+  }
+
+  function onClick(e) {
+    e.preventDefault();
+    var now = Date.now();
+
+    if (!e.isTrusted) return;                         // script se bheja fake click
+    if (isBot) return;                                // bot / headless
+    if (now - loadedAt < MIN_DELAY) return;           // 1 second ke andar ka click
+
+    var byKeyboard = e.detail === 0 && humanSignals > 0;
+    if (!byKeyboard && (now - lastPointerDown > 3000 || humanSignals === 0)) return;   // asli touch/mouse nahi
+
+    startDownload();
+    note.textContent = 'डाउनलोड शुरू हो गया है… · Download started…';
+
+    if (!alreadyCounted()) {                          // count sirf ek baar per visitor
+      markCounted();
+      countClick();
+      Array.prototype.forEach.call(btns, function (b) { b.classList.add('done'); });
+    }
+  }
+  Array.prototype.forEach.call(btns, function (b) { b.addEventListener('click', onClick); });
+})();
+</script>
+</body>
+</html>
